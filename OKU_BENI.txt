@@ -1,0 +1,71 @@
+BENZER FOTOGRAF VE VIDEO BULUCU
+===============================
+
+ACMAK
+- BASLAT.bat dosyasina cift tiklayin.
+  * Python yoksa indirme sayfasi acilir. Kurarken ilk ekrandaki
+    "Add python.exe to PATH" kutusunu isaretleyin, sonra BASLAT.bat'i tekrar acin.
+  * Ilk acilista gerekli paketler otomatik kurulur (internet gerekir, bir kez,
+    birkac dakika surebilir).
+
+MASAUSTU KISAYOLU
+- KISAYOL_OLUSTUR.bat'a bir kez cift tiklayin: masaustune uygulama simgeli
+  "Benzer Fotograf Bulucu" kisayolu eklenir. Sonra programi oradan acabilirsiniz.
+
+KULLANMAK
+1) "Klasor sec" ile fotograf klasorunuzu secin (tarama hemen baslamaz).
+   "Tarama secenekleri"nden dosyalarin neye gore eslesecegini secin:
+   gorsel benzerlik, birebir ayni icerik, ayni ad, ayni boyut, ayni cozunurluk,
+   ayni tarih. Birden fazla secerseniz "HEPSI uysun" ya da "HERHANGI BIRI uysun"
+   diyebilirsiniz. Sonra "Taramayi baslat"a basin.
+2) Soldaki listede benzer gruplar cikar. Bir gruba tiklayin, ortada fotograflar gorunur.
+   Yesil ve "ONERILEN" yazan, saklanmasi onerilen (en yuksek cozunurluklu) dosyadir.
+   Bir fotografa tiklamak sadece ONIZLER (turuncu cerceve), secmez.
+   SECMEK icin fotografin sag ust kosesindeki "o Sec" dugmesine tiklayin (ya da Ctrl+tik).
+   Baska fotografa tiklayinca secimler kalkmaz; ust cubuktaki X ile ya da fotografin
+   "Secildi" dugmesine tekrar tiklayarak kaldirabilirsiniz.
+3) SILMEK: Fotografa tiklayip Delete tusuna basin (secili dosya varsa secilenler silinir).
+   Dosya Geri Donusum Kutusu'na gider, yani gerekirse geri alabilirsiniz.
+   "Onerileni tut, bu gruptakileri sil" dugmesi gruptaki fazlaliklari tek seferde siler.
+4) TASIMAK: Fotografi surukleyip sagdaki "Tasima klasorleri" listesindeki bir klasorun
+   uzerine birakin. Listeye "+ Klasor ekle" ile ya da Gezgin'den klasor surukleyerek
+   klasor ekleyebilirsiniz. Fotografi dogrudan bir Windows Gezgini penceresine de
+   surukleyebilirsiniz (baska diske tasirken Shift'e basili tutun).
+5) Cift tiklama dosyayi acar. Page Up / Page Down ile gruplar arasinda gecilir.
+
+Tarama sonuclari kaydedilir; ayni klasoru tekrar taramak cok hizlidir.
+
+KISILERE GORE GRUPLAMA (YUZ TANIMA)
+- "Islem" listesinden "Kisilere gore grupla"yi secip taramayi baslatin.
+- Ilk kullanimda yuz tanima modelleri (~40 MB) bir kez internetten iner.
+  Fotograflariniz hicbir yere gonderilmez; her sey bilgisayarinizda yapilir.
+- Soldaki listede bir kisiye sag tiklayip isim verebilir ya da iki kisiyi
+  birlestirebilirsiniz. Isimler sonraki taramalarda hatirlanir.
+
+YENI OZELLIKLER
+- Geri al: Ctrl+Z ya da ustteki "Geri al" dugmesi (silme, tasima, adlandirma, dondurme...).
+  Silinenler program kapanirken Geri Donusum Kutusu'na gonderilir.
+- Benzer gruplarda "onerilen" artik EN NET fotograftir.
+- Yan yana karsilastir: iki fotograf secip sag tik (birlikte yakinlasir).
+- Klavye: ok tuslari ile gezin, Delete sil, Bosluk tam ekran, Enter ac, Ctrl+A hepsini sec.
+- Islem listesinde: "Kotu fotograflari bul" ve "Iki klasoru karsilastir".
+- Araclar menusu: tarihe gore klasorlere ayir, toplu yeniden adlandir.
+- Sag tik: saga/sola dondur.
+- Program kapanip acilinca son tarama sonuclari geri gelir; incelenen gruplar isaretlidir.
+- Tasima klasorune birakinca "Tasi / Kopyala" diye sorar.
+
+KAYNAGA GORE AYIRMA (TIKTOK, WHATSAPP, SNAPCHAT...)
+- "Islem" listesinden "Butun videolari listele" (ya da fotograflari) secip taramayi baslatin.
+- Soldaki "Grupla" kutusundan "Kaynaga gore"yi secin: Kamera, TikTok, WhatsApp, Snapchat,
+  Instagram, Facebook, Telegram, Pinterest, CapCut, ekran goruntuleri... ayri gruplarda,
+  aya gore bolunmus olarak listelenir.
+- Kaynak, dosya adindan ve dosyanin icindeki izlerden anlasilir. Izi olmayanlar
+  "Kaynagi belirsiz" grubunda toplanir.
+
+TEK DOSYA .EXE ISTERSENIZ (istege bagli)
+- BASLAT.bat en az bir kez calistiktan sonra EXE_OLUSTUR.bat'a cift tiklayin.
+- Birkac dakika sonra bu klasorde BenzerFotografBul.exe olusur.
+- Windows "bilinmeyen yayinci" uyarisi verirse "Ek bilgi" > "Yine de calistir" deyin.
+
+SORUN OLURSA
+- Uygulama hata verirse bu klasorde hata_kaydi.txt olusur; icerigini gonderin.
